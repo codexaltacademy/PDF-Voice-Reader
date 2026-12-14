@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Voice Reader</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" integrity="sha512-q+4liFwdPC/bNdhUpZx6aXDx/h77yEQtn4I1slHydcbZK34nLaR3cAeYSJshoxIOq3mjEf7xJE8YWIUHMn+oCQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <link rel="stylesheet" href="pdf-reader.css">
+</head>
+<body>
+
+    <div class="reader-card">
+
+        <div class="reader-content">
+            <div class="icon-box">🎧</div>
+
+            <h2>PDF Voice Reader</h2>
+            <p>Convert PDF documents into audio and listen effortlessly</p>
+
+            <label class="upload-label" id="uploadLabel">
+                📄 Choose PDF File
+                <input type="file" id="fileInput" accept=".pdf,application/pdf">
+            </label>
+
+            <!-- Control buttons  -->
+
+            <div class="controls">
+                <button id="btnRead">▶ Play</button>
+                <button id="btnPause">Ⅱ Pause</button>
+                <button id="btnRestart">↺ Restart</button>
+                <button id="btnStop">■ Stop</button>
+            </div>
+
+            <div class="status-box" id="status">Waiting for PDF document...</div>
+
+        </div>
+
+    </div>
+    
+ <script src="pdf-reader.js"></script>   
+</body>
+</html>

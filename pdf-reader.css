@@ -1,0 +1,169 @@
+:root{
+    --bg-color:#090d16;
+    --card-bg:#131b2e;
+    --border-color:#233148;
+    --text-primary:#f8fafc;
+    --text-secondary:#94a3b8;
+    --accent-cyan:#38bdf8;
+    --accent-purple:#c084fc;
+    --accent-pink:#f43f5e;
+    --accent-green:#4ade80;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+}
+
+.reader-card{
+    width: 100%;
+    max-width: 460px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 36px 28px;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+.reader-content{
+    position: relative;
+}
+
+.icon-box{
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+    font-size: 28px;
+    margin: 0 auto 16px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
+}
+
+h2{
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+    background: linear-gradient(135deg, #ffffff 0%, #dfaced 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+p{
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+/* File input box  */
+
+.upload-label{
+    display: block;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 1.5px dashed var(--border-color);
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.5);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-label:hover{
+    border-color: var(--accent-cyan);
+    background: rgba(56, 189, 248, 0.05);
+    color: var(--text-primary);
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.controls{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.08);
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    outline: none;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    border-color: var(--accent-cyan);
+}
+
+#btnRead{
+    background: linear-gradient(135deg, var(--accent-cyan), #2563eb);
+    border: none;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(56, 189, 248, 0.25);
+}
+
+#btnPause{
+    background: rgba(192, 132, 252, 0.15);
+    color: var(--accent-purple);
+    border-color: rgba(192, 132, 252, 0.3);
+}
+
+#btnStop{
+    background: rgba(244, 63, 94, 0.15);
+    color: var(--accent-pink);
+    border-color: rgba(244, 63, 94, 0.3);
+}
+
+#btnRestart{
+    background: rgba(74, 222, 128, 0.15);
+    color: var(--accent-green);
+    border-color: rgba(74, 222, 128, 0.3);
+}
+
+button:disabled{
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* Status indicator */
+
+.status-box{
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid var(--border-color);
+    color: var(--accent-cyan);
+    font-size: 0.8rem;
+    font-weight: 600;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
